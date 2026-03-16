@@ -1,0 +1,222 @@
+{
+  "125": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "Luke Lilledahl",        "top_school": "PSU",  "bot_seed": 16, "bot_name": "Ezekiel Witt",          "bot_school": "NDSU"},
+      {"top_seed": 9,  "top_name": "Maximo Renteria",       "top_school": "ORST", "bot_seed": 8,  "bot_name": "Dean Peterson",          "bot_school": "IOWA"},
+      {"top_seed": 5,  "top_name": "Troy Spratley",         "top_school": "OKST", "bot_seed": 12, "bot_name": "Vincent Robinson",       "bot_school": "NCST"},
+      {"top_seed": 13, "top_name": "Stevo Poulin",          "top_school": "ISU",  "bot_seed": 4,  "bot_name": "Sheldon Seymour",        "bot_school": "LEH"},
+      {"top_seed": 3,  "top_name": "Nic Bouzakis",          "top_school": "OHST", "bot_seed": 14, "bot_name": "Jacob Moran",            "bot_school": "IND"},
+      {"top_seed": 11, "top_name": "Tyler Klinsky",         "top_school": "RID",  "bot_seed": 6,  "bot_name": "Jore Volk",              "bot_school": "MINN"},
+      {"top_seed": 7,  "top_name": "Nico Provo",            "top_school": "STAN", "bot_seed": 10, "bot_name": "Marc-Anthony McGowan",   "bot_school": "PRIN"},
+      {"top_seed": 15, "top_name": "Koda Holeman",          "top_school": "POLY", "bot_seed": 2,  "bot_name": "Eddie Ventresca",        "bot_school": "VT"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  },
+  "133": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "Jax Forrest",           "top_school": "OKST", "bot_seed": 16, "bot_name": "Zan Fugitt",             "bot_school": "WIS"},
+      {"top_seed": 9,  "top_name": "Dominick Serrano",      "top_school": "UNCO", "bot_seed": 8,  "bot_name": "Markel Baker",           "bot_school": "NIU"},
+      {"top_seed": 5,  "top_name": "Kyler Larkin",          "top_school": "ASU",  "bot_seed": 12, "bot_name": "Evan Mougalian",         "bot_school": "PENN"},
+      {"top_seed": 13, "top_name": "Jacob Van Dee",         "top_school": "NEB",  "bot_seed": 4,  "bot_name": "Aaron Seidel",           "bot_school": "VT"},
+      {"top_seed": 3,  "top_name": "Marcus Blaze",          "top_school": "PSU",  "bot_seed": 14, "bot_name": "Ethan Berginc",          "bot_school": "ARMY"},
+      {"top_seed": 11, "top_name": "Tyler Ferrara",         "top_school": "COR",  "bot_seed": 6,  "bot_name": "Drake Ayala",            "bot_school": "IOWA"},
+      {"top_seed": 7,  "top_name": "Lucas Byrd",            "top_school": "ILL",  "bot_seed": 10, "bot_name": "Maximilian Leete",       "bot_school": "AMER"},
+      {"top_seed": 15, "top_name": "Tyler Knox",            "top_school": "STAN", "bot_seed": 2,  "bot_name": "Ben Davino",             "bot_school": "OHST"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  },
+  "141": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "Jesse Mendez",          "top_school": "OHST", "bot_seed": 16, "bot_name": "Ryan Jack",              "bot_school": "NCST"},
+      {"top_seed": 9,  "top_name": "Joey Olivieri",         "top_school": "RUT",  "bot_seed": 8,  "bot_name": "Vance Vombaur",          "bot_school": "MINN"},
+      {"top_seed": 5,  "top_name": "Luke Stanich",          "top_school": "LEH",  "bot_seed": 12, "bot_name": "Luke Simcox",            "bot_school": "UNC"},
+      {"top_seed": 13, "top_name": "Wyatt Henson",          "top_school": "LH",   "bot_seed": 4,  "bot_name": "Anthony Echemendia",     "bot_school": "ISU"},
+      {"top_seed": 3,  "top_name": "Brock Hardy",           "top_school": "NEB",  "bot_seed": 14, "bot_name": "Braeden Davis",          "bot_school": "PSU"},
+      {"top_seed": 11, "top_name": "CJ Composto",           "top_school": "PENN", "bot_seed": 6,  "bot_name": "Vince Cornella",         "bot_school": "COR"},
+      {"top_seed": 7,  "top_name": "Nasir Bailey",          "top_school": "IOWA", "bot_seed": 10, "bot_name": "Jack Consiglio",         "bot_school": "STAN"},
+      {"top_seed": 15, "top_name": "Elijah Griffin",        "top_school": "RID",  "bot_seed": 2,  "bot_name": "Sergio Vega",            "bot_school": "OKST"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  },
+  "149": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "Shayne Van Ness",       "top_school": "PSU",  "bot_seed": 16, "bot_name": "Jacob Frost",            "bot_school": "ISU"},
+      {"top_seed": 9,  "top_name": "David Evans",           "top_school": "UVU",  "bot_seed": 8,  "bot_name": "Casey Swiderski",        "bot_school": "OKST"},
+      {"top_seed": 5,  "top_name": "Koy Buesgens",          "top_school": "NCST", "bot_seed": 12, "bot_name": "Carter Young",           "bot_school": "MD"},
+      {"top_seed": 13, "top_name": "Joseph Zargo",          "top_school": "WIS",  "bot_seed": 4,  "bot_name": "Collin Gaj",             "bot_school": "VT"},
+      {"top_seed": 3,  "top_name": "Cross Wasilewski",      "top_school": "PENN", "bot_seed": 14, "bot_name": "Caleb Rathjen",          "bot_school": "UNI"},
+      {"top_seed": 11, "top_name": "Lachlan McNeil",        "top_school": "MICH", "bot_seed": 6,  "bot_name": "Caleb Tyus",             "bot_school": "SIUE"},
+      {"top_seed": 7,  "top_name": "Ethan Stiles",          "top_school": "OHST", "bot_seed": 10, "bot_name": "Aden Valencia",          "bot_school": "STAN"},
+      {"top_seed": 15, "top_name": "Ryder Block",           "top_school": "IOWA", "bot_seed": 2,  "bot_name": "Jaxon Joy",              "bot_school": "COR"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  },
+  "157": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "PJ Duke",               "top_school": "PSU",  "bot_seed": 16, "bot_name": "Cael Swensen",           "bot_school": "SDSU"},
+      {"top_seed": 9,  "top_name": "Daniel Cardenas",       "top_school": "STAN", "bot_seed": 8,  "bot_name": "Brandon Cannon",         "bot_school": "OHST"},
+      {"top_seed": 5,  "top_name": "Landon Robideau",       "top_school": "OKST", "bot_seed": 12, "bot_name": "Vinny Zerban",           "bot_school": "ISU"},
+      {"top_seed": 13, "top_name": "Derek Raike",           "top_school": "OHIO", "bot_seed": 4,  "bot_name": "Kaleb Larkin",           "bot_school": "ASU"},
+      {"top_seed": 3,  "top_name": "Meyer Shapiro",         "top_school": "COR",  "bot_seed": 14, "bot_name": "Ethen Miller",           "bot_school": "VT"},
+      {"top_seed": 11, "top_name": "Ty Watters",            "top_school": "WVU",  "bot_seed": 6,  "bot_name": "Jude Swisher",           "bot_school": "PENN"},
+      {"top_seed": 7,  "top_name": "Kannon Webster",        "top_school": "ILL",  "bot_seed": 10, "bot_name": "Logan Rozynski",         "bot_school": "LEH"},
+      {"top_seed": 15, "top_name": "Cameron Catrabone",     "top_school": "MICH", "bot_seed": 2,  "bot_name": "Antrell Taylor",         "bot_school": "NEB"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  },
+  "165": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "Mitchell Mesenbrink",   "top_school": "PSU",  "bot_seed": 16, "bot_name": "Paddy Gallagher",        "bot_school": "OHST"},
+      {"top_seed": 9,  "top_name": "Bryce Hepner",          "top_school": "UNC",  "bot_seed": 8,  "bot_name": "Matty Bianchi",          "bot_school": "UALR"},
+      {"top_seed": 5,  "top_name": "LaDarion Lockett",      "top_school": "OKST", "bot_seed": 12, "bot_name": "Cesar Alvan",            "bot_school": "COL"},
+      {"top_seed": 13, "top_name": "Andrew Sparks",         "top_school": "MINN", "bot_seed": 4,  "bot_name": "Nicco Ruiz",             "bot_school": "ASU"},
+      {"top_seed": 3,  "top_name": "Mikey Caliendo",        "top_school": "IOWA", "bot_seed": 14, "bot_name": "Andrew Barbosa",         "bot_school": "RUT"},
+      {"top_seed": 11, "top_name": "Ryder Downey",          "top_school": "UNI",  "bot_seed": 6,  "bot_name": "LJ Araujo",              "bot_school": "NEB"},
+      {"top_seed": 7,  "top_name": "Max Brignola",          "top_school": "LEH",  "bot_seed": 10, "bot_name": "Will Denny",             "bot_school": "NCST"},
+      {"top_seed": 15, "top_name": "Connor Euton",          "top_school": "ISU",  "bot_seed": 2,  "bot_name": "Joey Blaze",             "bot_school": "PUR"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  },
+  "174": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "Levi Haines",           "top_school": "PSU",  "bot_seed": 16, "bot_name": "Nick Fine",              "bot_school": "COL"},
+      {"top_seed": 9,  "top_name": "Beau Mantanona",        "top_school": "MICH", "bot_seed": 8,  "bot_name": "Alex Facundo",           "bot_school": "OKST"},
+      {"top_seed": 5,  "top_name": "Patrick Kennedy",       "top_school": "IOWA", "bot_seed": 12, "bot_name": "Carter Schubert",        "bot_school": "OKLA"},
+      {"top_seed": 13, "top_name": "Carter Baer",           "top_school": "BING", "bot_seed": 4,  "bot_name": "Carson Kharchla",        "bot_school": "OHST"},
+      {"top_seed": 3,  "top_name": "Christopher Minto",     "top_school": "NEB",  "bot_seed": 14, "bot_name": "Moses Espinoza-Owens",   "bot_school": "SDSU"},
+      {"top_seed": 11, "top_name": "MJ Gaitan",             "top_school": "ISU",  "bot_seed": 6,  "bot_name": "Matty Singleton",        "bot_school": "NCST"},
+      {"top_seed": 7,  "top_name": "Cam Steed",             "top_school": "MIZZ", "bot_seed": 10, "bot_name": "Myles Takats",           "bot_school": "BUCK"},
+      {"top_seed": 15, "top_name": "Danny Wask",            "top_school": "NAVY", "bot_seed": 2,  "bot_name": "Simon Ruiz",             "bot_school": "COR"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  },
+  "184": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "Rocco Welsh",           "top_school": "PSU",  "bot_seed": 16, "bot_name": "Rylan Rogers",           "bot_school": "LEH"},
+      {"top_seed": 9,  "top_name": "Chris Moore",           "top_school": "ILL",  "bot_seed": 8,  "bot_name": "Silas Allred",           "bot_school": "NEB"},
+      {"top_seed": 5,  "top_name": "Brock Mantanona",       "top_school": "MICH", "bot_seed": 12, "bot_name": "Dylan Fishback",         "bot_school": "OHST"},
+      {"top_seed": 13, "top_name": "Isaac Dean",            "top_school": "ISU",  "bot_seed": 4,  "bot_name": "James Conway",           "bot_school": "F&M"},
+      {"top_seed": 3,  "top_name": "Max McEnelly",          "top_school": "MINN", "bot_seed": 14, "bot_name": "Jaden Bullock",          "bot_school": "VT"},
+      {"top_seed": 11, "top_name": "Shane Cartagena-Walsh", "top_school": "RUT",  "bot_seed": 6,  "bot_name": "Eddie Neitenbach",       "bot_school": "WYO"},
+      {"top_seed": 7,  "top_name": "Angelo Ferrari",        "top_school": "IOWA", "bot_seed": 10, "bot_name": "Caleb Campos",           "bot_school": "AMER"},
+      {"top_seed": 15, "top_name": "Sal Perrine",           "top_school": "OHIO", "bot_seed": 2,  "bot_name": "Aeoden Sinclair",        "bot_school": "MIZZ"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  },
+  "197": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "Josh Barr",             "top_school": "PSU",  "bot_seed": 16, "bot_name": "Branson John",           "bot_school": "MD"},
+      {"top_seed": 9,  "top_name": "Angelo Posada",         "top_school": "STAN", "bot_seed": 8,  "bot_name": "DJ Parker",              "bot_school": "OKLA"},
+      {"top_seed": 5,  "top_name": "Joey Novak",            "top_school": "WYO",  "bot_seed": 12, "bot_name": "Luke Geog",              "bot_school": "OHST"},
+      {"top_seed": 13, "top_name": "Bennett Berge",         "top_school": "SDSU", "bot_seed": 4,  "bot_name": "Sonny Sasso",            "bot_school": "VT"},
+      {"top_seed": 3,  "top_name": "Stephen Little",        "top_school": "UALR", "bot_seed": 14, "bot_name": "Gabe Sollars",           "bot_school": "IND"},
+      {"top_seed": 11, "top_name": "Camden McDanel",        "top_school": "NEB",  "bot_seed": 6,  "bot_name": "Justin Rademacher",      "bot_school": "ORST"},
+      {"top_seed": 7,  "top_name": "Cody Merrill",          "top_school": "OKST", "bot_seed": 10, "bot_name": "Mac Stout",              "bot_school": "PITT"},
+      {"top_seed": 15, "top_name": "Remy Cotton",           "top_school": "RUT",  "bot_seed": 2,  "bot_name": "Rocky Elam",             "bot_school": "ISU"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  },
+  "285": {
+    "first_round": [
+      {"top_seed": 1,  "top_name": "Yonger Bastida",        "top_school": "ISU",  "bot_seed": 16, "bot_name": "Jimmy Mullen",           "bot_school": "VT"},
+      {"top_seed": 9,  "top_name": "Cole Mirasola",         "top_school": "PSU",  "bot_seed": 8,  "bot_name": "Ben Kueter",             "bot_school": "IOWA"},
+      {"top_seed": 5,  "top_name": "Nick Feldman",          "top_school": "OHST", "bot_seed": 12, "bot_name": "Braxton Amos",           "bot_school": "WIS"},
+      {"top_seed": 13, "top_name": "Spencer Lanosga",       "top_school": "NAVY", "bot_seed": 4,  "bot_name": "AJ Ferrari",             "bot_school": "NEB"},
+      {"top_seed": 3,  "top_name": "Taye Ghadiali",         "top_school": "MICH", "bot_seed": 14, "bot_name": "Koy Hopke",              "bot_school": "MINN"},
+      {"top_seed": 11, "top_name": "Devon Dawson",          "top_school": "NIU",  "bot_seed": 6,  "bot_name": "Nathan Taylor",          "bot_school": "LEH"},
+      {"top_seed": 7,  "top_name": "Konner Doucet",         "top_school": "OKST", "bot_seed": 10, "bot_name": "David Szuba",            "bot_school": "ASU"},
+      {"top_seed": 15, "top_name": "Brady Colbert",         "top_school": "ARMY", "bot_seed": 2,  "bot_name": "Isaac Trumble",          "bot_school": "NCST"}
+    ],
+    "projected_path": {
+      "1": {"r2": 9,  "qf": 8,  "sf": 4,  "final": 2},
+      "2": {"r2": 15, "qf": 7,  "sf": 3,  "final": 1},
+      "3": {"r2": 14, "qf": 6,  "sf": 2,  "final": 1},
+      "4": {"r2": 13, "qf": 5,  "sf": 1,  "final": 2},
+      "5": {"r2": 12, "qf": 4,  "sf": 2,  "final": 1},
+      "6": {"r2": 11, "qf": 3,  "sf": 1,  "final": 2},
+      "7": {"r2": 10, "qf": 2,  "sf": 3,  "final": 1},
+      "8": {"r2": 9,  "qf": 1,  "sf": 4,  "final": 2}
+    }
+  }
+}

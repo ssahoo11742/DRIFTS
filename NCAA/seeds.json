@@ -1,0 +1,2972 @@
+[
+  {
+    "name": "Luke Lilledahl",
+    "school": "PSU",
+    "weight": 125,
+    "seed": 1,
+    "record": "20-0",
+    "price": 16,
+    "personal_rating": 10
+  },
+  {
+    "name": "Jett Strickenberger",
+    "school": "WVU",
+    "weight": 125,
+    "seed": 17,
+    "record": "19-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ezekiel Witt",
+    "school": "NDSU",
+    "weight": 125,
+    "seed": 16,
+    "record": "23-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Maximo Renteria",
+    "school": "ORST",
+    "weight": 125,
+    "seed": 9,
+    "record": "20-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ayden Smith",
+    "school": "RUT",
+    "weight": 125,
+    "seed": 24,
+    "record": "16-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Kael Lauridsen",
+    "school": "NEB",
+    "weight": 125,
+    "seed": 25,
+    "record": "16-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Dean Peterson",
+    "school": "IOWA",
+    "weight": 125,
+    "seed": 8,
+    "record": "14-6",
+    "price": 3,
+    "personal_rating": 7
+  },
+  {
+    "name": "Troy Spratley",
+    "school": "OKST",
+    "weight": 125,
+    "seed": 5,
+    "record": "16-3",
+    "price": 7,
+    "personal_rating": 9
+  },
+  {
+    "name": "Andrew Binni",
+    "school": "NAVY",
+    "weight": 125,
+    "seed": 28,
+    "record": "17-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Conrad Hendriksen",
+    "school": "OKLA",
+    "weight": 125,
+    "seed": 21,
+    "record": "15-12",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Vincent Robinson",
+    "school": "NCST",
+    "weight": 125,
+    "seed": 12,
+    "record": "15-4",
+    "price": 0,
+    "personal_rating": 5
+  },
+  {
+    "name": "Stevo Poulin",
+    "school": "ISU",
+    "weight": 125,
+    "seed": 13,
+    "record": "15-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Diego Sotelo",
+    "school": "MICH",
+    "weight": 125,
+    "seed": 20,
+    "record": "13-12",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Tyler Chappell",
+    "school": "PITT",
+    "weight": 125,
+    "seed": 29,
+    "record": "13-13",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Sheldon Seymour",
+    "school": "LEH",
+    "weight": 125,
+    "seed": 4,
+    "record": "19-0",
+    "price": 9,
+    "personal_rating": 7
+  },
+  {
+    "name": "Nic Bouzakis",
+    "school": "OHST",
+    "weight": 125,
+    "seed": 3,
+    "record": "16-2",
+    "price": 10,
+    "personal_rating": 7
+  },
+  {
+    "name": "Sulayman Bah",
+    "school": "COL",
+    "weight": 125,
+    "seed": 30,
+    "record": "23-12",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Kysen Terukina",
+    "school": "UNC",
+    "weight": 125,
+    "seed": 19,
+    "record": "15-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jacob Moran",
+    "school": "IND",
+    "weight": 125,
+    "seed": 14,
+    "record": "17-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Tyler Klinsky",
+    "school": "RID",
+    "weight": 125,
+    "seed": 11,
+    "record": "26-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Davis Motyka",
+    "school": "PENN",
+    "weight": 125,
+    "seed": 22,
+    "record": "17-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Brady Roark",
+    "school": "SDSU",
+    "weight": 125,
+    "seed": 27,
+    "record": "21-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jore Volk",
+    "school": "MINN",
+    "weight": 125,
+    "seed": 6,
+    "record": "22-5",
+    "price": 6,
+    "personal_rating": 6
+  },
+  {
+    "name": "Nico Provo",
+    "school": "STAN",
+    "weight": 125,
+    "seed": 7,
+    "record": "13-5",
+    "price": 4,
+    "personal_rating": null
+  },
+  {
+    "name": "Cooper Flynn",
+    "school": "CHAT",
+    "weight": 125,
+    "seed": 26,
+    "record": "18-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Nicolar Rivera",
+    "school": "WIS",
+    "weight": 125,
+    "seed": 23,
+    "record": "18-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Marc-Anthony McGowan",
+    "school": "PRIN",
+    "weight": 125,
+    "seed": 10,
+    "record": "15-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Koda Holeman",
+    "school": "POLY",
+    "weight": 125,
+    "seed": 15,
+    "record": "19-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Spencer Moore",
+    "school": "ILL",
+    "weight": 125,
+    "seed": 18,
+    "record": "17-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Desmond Pleasant",
+    "school": "DREX",
+    "weight": 125,
+    "seed": 31,
+    "record": "23-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Eddie Ventresca",
+    "school": "VT",
+    "weight": 125,
+    "seed": 2,
+    "record": "19-2",
+    "price": 12,
+    "personal_rating": 6
+  },
+  {
+    "name": "Jace Schafer",
+    "school": "BLOO",
+    "weight": 125,
+    "seed": 33,
+    "record": "23-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Mack Mauger",
+    "school": "MIZZ",
+    "weight": 125,
+    "seed": 32,
+    "record": "22-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jax Forrest",
+    "school": "OKST",
+    "weight": 133,
+    "seed": 1,
+    "record": "13-0",
+    "price": 16,
+    "personal_rating": 9
+  },
+  {
+    "name": "T.K. Davis",
+    "school": "GW",
+    "weight": 133,
+    "seed": 17,
+    "record": "24-1",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Zan Fugitt",
+    "school": "WIS",
+    "weight": 133,
+    "seed": 16,
+    "record": "20-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Dominick Serrano",
+    "school": "UNCO",
+    "weight": 133,
+    "seed": 9,
+    "record": "15-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Blake Boarman",
+    "school": "PUR",
+    "weight": 133,
+    "seed": 24,
+    "record": "12-15",
+    "price": 0,
+    "personal_rating": 3
+  },
+  {
+    "name": "Will Betancourt",
+    "school": "RID",
+    "weight": 133,
+    "seed": 25,
+    "record": "23-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Markel Baker",
+    "school": "NIU",
+    "weight": 133,
+    "seed": 8,
+    "record": "26-4",
+    "price": 3,
+    "personal_rating": 6
+  },
+  {
+    "name": "Kyler Larkin",
+    "school": "ASU",
+    "weight": 133,
+    "seed": 5,
+    "record": "18-2",
+    "price": 7,
+    "personal_rating": 8
+  },
+  {
+    "name": "Garrett Grice",
+    "school": "ISU",
+    "weight": 133,
+    "seed": 28,
+    "record": "6-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Sean Spidle",
+    "school": "NW",
+    "weight": 133,
+    "seed": 21,
+    "record": "15-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Evan Mougalian",
+    "school": "PENN",
+    "weight": 133,
+    "seed": 12,
+    "record": "21-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jacob Van Dee",
+    "school": "NEB",
+    "weight": 133,
+    "seed": 13,
+    "record": "17-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Julian Farber",
+    "school": "UNI",
+    "weight": 133,
+    "seed": 20,
+    "record": "18-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Luke Willochell",
+    "school": "WYO",
+    "weight": 133,
+    "seed": 29,
+    "record": "15-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Aaron Seidel",
+    "school": "VT",
+    "weight": 133,
+    "seed": 4,
+    "record": "18-1",
+    "price": 9,
+    "personal_rating": 10
+  },
+  {
+    "name": "Marcus Blaze",
+    "school": "PSU",
+    "weight": 133,
+    "seed": 3,
+    "record": "21-1",
+    "price": 10,
+    "personal_rating": 9
+  },
+  {
+    "name": "Gabe Whisenhunt",
+    "school": "ORST",
+    "weight": 133,
+    "seed": 30,
+    "record": "9-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Gage Walker",
+    "school": "MIZZ",
+    "weight": 133,
+    "seed": 19,
+    "record": "17-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ethan Berginc",
+    "school": "ARMY",
+    "weight": 133,
+    "seed": 14,
+    "record": "16-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Tyler Ferrara",
+    "school": "COR",
+    "weight": 133,
+    "seed": 11,
+    "record": "23-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Zach Redding",
+    "school": "NCST",
+    "weight": 133,
+    "seed": 22,
+    "record": "12-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Marcel Lopez",
+    "school": "SIUE",
+    "weight": 133,
+    "seed": 27,
+    "record": "26-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Drake Ayala",
+    "school": "IOWA",
+    "weight": 133,
+    "seed": 6,
+    "record": "13-8",
+    "price": 6,
+    "personal_rating": 8
+  },
+  {
+    "name": "Lucas Byrd",
+    "school": "ILL",
+    "weight": 133,
+    "seed": 7,
+    "record": "20-2",
+    "price": 4,
+    "personal_rating": 7.5
+  },
+  {
+    "name": "Dylan Shawver",
+    "school": "RUT",
+    "weight": 133,
+    "seed": 26,
+    "record": "20-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Braxton Brown",
+    "school": "MD",
+    "weight": 133,
+    "seed": 23,
+    "record": "17-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Maximilian Leete",
+    "school": "AMER",
+    "weight": 133,
+    "seed": 10,
+    "record": "16-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Tyler Knox",
+    "school": "STAN",
+    "weight": 133,
+    "seed": 15,
+    "record": "14-5",
+    "price": 0,
+    "personal_rating": 3
+  },
+  {
+    "name": "Gunner Andrick",
+    "school": "WVU",
+    "weight": 133,
+    "seed": 18,
+    "record": "24-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Gable Strickland",
+    "school": "LH",
+    "weight": 133,
+    "seed": 31,
+    "record": "26-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ben Davino",
+    "school": "OHST",
+    "weight": 133,
+    "seed": 2,
+    "record": "27-1",
+    "price": 12,
+    "personal_rating": 10
+  },
+  {
+    "name": "Carter Schmidt",
+    "school": "OKLA",
+    "weight": 133,
+    "seed": 33,
+    "record": "7-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Andrew Austin",
+    "school": "CMU",
+    "weight": 133,
+    "seed": 32,
+    "record": "20-13",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jesse Mendez",
+    "school": "OHST",
+    "weight": 141,
+    "seed": 1,
+    "record": "22-0",
+    "price": 16,
+    "personal_rating": 10
+  },
+  {
+    "name": "Caedyn Ricciardi",
+    "school": "NAVY",
+    "weight": 141,
+    "seed": 17,
+    "record": "18-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ryan Jack",
+    "school": "NCST",
+    "weight": 141,
+    "seed": 16,
+    "record": "15-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Joey Olivieri",
+    "school": "RUT",
+    "weight": 141,
+    "seed": 9,
+    "record": "19-2",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Nash Singleton",
+    "school": "ORST",
+    "weight": 141,
+    "seed": 24,
+    "record": "15-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Tom Crook",
+    "school": "VT",
+    "weight": 141,
+    "seed": 25,
+    "record": "20-12",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Vance Vombaur",
+    "school": "MINN",
+    "weight": 141,
+    "seed": 8,
+    "record": "21-6",
+    "price": 3,
+    "personal_rating": null
+  },
+  {
+    "name": "Luke Stanich",
+    "school": "LEH",
+    "weight": 141,
+    "seed": 5,
+    "record": "13-0",
+    "price": 7,
+    "personal_rating": null
+  },
+  {
+    "name": "Pierson Manville",
+    "school": "ASU",
+    "weight": 141,
+    "seed": 28,
+    "record": "17-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Tyler Wells",
+    "school": "OKLA",
+    "weight": 141,
+    "seed": 21,
+    "record": "16-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Luke Simcox",
+    "school": "UNC",
+    "weight": 141,
+    "seed": 12,
+    "record": "16-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Wyatt Henson",
+    "school": "LH",
+    "weight": 141,
+    "seed": 13,
+    "record": "24-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Julian Tagg",
+    "school": "SDSU",
+    "weight": 141,
+    "seed": 20,
+    "record": "18-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jordan Titus",
+    "school": "WVU",
+    "weight": 141,
+    "seed": 29,
+    "record": "16-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Anthony Echemendia",
+    "school": "ISU",
+    "weight": 141,
+    "seed": 4,
+    "record": "19-3",
+    "price": 9,
+    "personal_rating": 6
+  },
+  {
+    "name": "Brock Hardy",
+    "school": "NEB",
+    "weight": 141,
+    "seed": 3,
+    "record": "20-5",
+    "price": 10,
+    "personal_rating": 8.5
+  },
+  {
+    "name": "Dario Lemus",
+    "school": "MD",
+    "weight": 141,
+    "seed": 30,
+    "record": "17-13",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Haiden Drury",
+    "school": "UVU",
+    "weight": 141,
+    "seed": 19,
+    "record": "21-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Braeden Davis",
+    "school": "PSU",
+    "weight": 141,
+    "seed": 14,
+    "record": "12-5",
+    "price": 0,
+    "personal_rating": 3
+  },
+  {
+    "name": "CJ Composto",
+    "school": "PENN",
+    "weight": 141,
+    "seed": 11,
+    "record": "16-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Lorenzo Frezza",
+    "school": "COL",
+    "weight": 141,
+    "seed": 22,
+    "record": "23-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Gable Porter",
+    "school": "UVA",
+    "weight": 141,
+    "seed": 27,
+    "record": "20-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Vince Cornella",
+    "school": "COR",
+    "weight": 141,
+    "seed": 6,
+    "record": "19-1",
+    "price": 6,
+    "personal_rating": null
+  },
+  {
+    "name": "Nasir Bailey",
+    "school": "IOWA",
+    "weight": 141,
+    "seed": 7,
+    "record": "14-7",
+    "price": 4,
+    "personal_rating": null
+  },
+  {
+    "name": "Braden Basile",
+    "school": "ARMY",
+    "weight": 141,
+    "seed": 26,
+    "record": "17-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Dylan Chappell",
+    "school": "BUCK",
+    "weight": 141,
+    "seed": 23,
+    "record": "21-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jack Consiglio",
+    "school": "STAN",
+    "weight": 141,
+    "seed": 10,
+    "record": "14-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Elijah Griffin",
+    "school": "RID",
+    "weight": 141,
+    "seed": 15,
+    "record": "26-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Carter Nogle",
+    "school": "AF",
+    "weight": 141,
+    "seed": 18,
+    "record": "25-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Billy DeKraker",
+    "school": "NW",
+    "weight": 141,
+    "seed": 31,
+    "record": "15-12",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Sergio Vega",
+    "school": "OKST",
+    "weight": 141,
+    "seed": 2,
+    "record": "19-0",
+    "price": 12,
+    "personal_rating": 10
+  },
+  {
+    "name": "Aldo Hernandez",
+    "school": "APP",
+    "weight": 141,
+    "seed": 33,
+    "record": "18-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Matthew Martino",
+    "school": "PRIN",
+    "weight": 141,
+    "seed": 32,
+    "record": "15-15",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Shayne Van Ness",
+    "school": "PSU",
+    "weight": 149,
+    "seed": 1,
+    "record": "21-0",
+    "price": 16,
+    "personal_rating": 8.7
+  },
+  {
+    "name": "Lucas Kapusta",
+    "school": "LH",
+    "weight": 149,
+    "seed": 17,
+    "record": "25-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jacob Frost",
+    "school": "ISU",
+    "weight": 149,
+    "seed": 16,
+    "record": "17-7",
+    "price": 0,
+    "personal_rating": 2
+  },
+  {
+    "name": "David Evans",
+    "school": "UVU",
+    "weight": 149,
+    "seed": 9,
+    "record": "20-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Andrew Clark",
+    "school": "RUT",
+    "weight": 149,
+    "seed": 24,
+    "record": "16-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Michael Gioffre",
+    "school": "ILL",
+    "weight": 149,
+    "seed": 25,
+    "record": "16-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Casey Swiderski",
+    "school": "OKST",
+    "weight": 149,
+    "seed": 8,
+    "record": "14-5",
+    "price": 3,
+    "personal_rating": 3
+  },
+  {
+    "name": "Koy Buesgens",
+    "school": "NCST",
+    "weight": 149,
+    "seed": 5,
+    "record": "21-3",
+    "price": 7,
+    "personal_rating": null
+  },
+  {
+    "name": "Kade Brown",
+    "school": "PITT",
+    "weight": 149,
+    "seed": 28,
+    "record": "14-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Gabe Willochell",
+    "school": "WYO",
+    "weight": 149,
+    "seed": 21,
+    "record": "17-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Carter Young",
+    "school": "MD",
+    "weight": 149,
+    "seed": 12,
+    "record": "15-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Joseph Zargo",
+    "school": "WIS",
+    "weight": 149,
+    "seed": 13,
+    "record": "18-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Chance Lamer",
+    "school": "NEB",
+    "weight": 149,
+    "seed": 20,
+    "record": "17-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Kaden Cassidy",
+    "school": "GMU",
+    "weight": 149,
+    "seed": 29,
+    "record": "15-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Collin Gaj",
+    "school": "VT",
+    "weight": 149,
+    "seed": 4,
+    "record": "20-8",
+    "price": 9,
+    "personal_rating": 6.7
+  },
+  {
+    "name": "Cross Wasilewski",
+    "school": "PENN",
+    "weight": 149,
+    "seed": 3,
+    "record": "24-3",
+    "price": 10,
+    "personal_rating": 4
+  },
+  {
+    "name": "Dylan Layton",
+    "school": "RID",
+    "weight": 149,
+    "seed": 30,
+    "record": "25-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Brock Herman",
+    "school": "UALR",
+    "weight": 149,
+    "seed": 19,
+    "record": "13-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Caleb Rathjen",
+    "school": "UNI",
+    "weight": 149,
+    "seed": 14,
+    "record": "9-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Lachlan McNeil",
+    "school": "MICH",
+    "weight": 149,
+    "seed": 11,
+    "record": "17-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Eligh Rivera",
+    "school": "PRIN",
+    "weight": 149,
+    "seed": 22,
+    "record": "13-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Andre Gonzales",
+    "school": "POLY",
+    "weight": 149,
+    "seed": 27,
+    "record": "17-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Caleb Tyus",
+    "school": "SIUE",
+    "weight": 149,
+    "seed": 6,
+    "record": "22-2",
+    "price": 6,
+    "personal_rating": null
+  },
+  {
+    "name": "Ethan Stiles",
+    "school": "OHST",
+    "weight": 149,
+    "seed": 7,
+    "record": "15-5",
+    "price": 4,
+    "personal_rating": null
+  },
+  {
+    "name": "Anderson Heap",
+    "school": "DAV",
+    "weight": 149,
+    "seed": 26,
+    "record": "20-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Max Petersen",
+    "school": "NDSU",
+    "weight": 149,
+    "seed": 23,
+    "record": "15-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Aden Valencia",
+    "school": "STAN",
+    "weight": 149,
+    "seed": 10,
+    "record": "16-7",
+    "price": 0,
+    "personal_rating": 2
+  },
+  {
+    "name": "Ryder Block",
+    "school": "IOWA",
+    "weight": 149,
+    "seed": 15,
+    "record": "13-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Eugene Harney",
+    "school": "MORG",
+    "weight": 149,
+    "seed": 18,
+    "record": "28-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ryan Michaels",
+    "school": "EDIN",
+    "weight": 149,
+    "seed": 31,
+    "record": "24-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jaxon Joy",
+    "school": "COR",
+    "weight": 149,
+    "seed": 2,
+    "record": "24-1",
+    "price": 12,
+    "personal_rating": 10
+  },
+  {
+    "name": "Austin McBurney",
+    "school": "BRWN",
+    "weight": 149,
+    "seed": 33,
+    "record": "21-13",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Clayton Jones",
+    "school": "MSU",
+    "weight": 149,
+    "seed": 32,
+    "record": "11-15",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "PJ Duke",
+    "school": "PSU",
+    "weight": 157,
+    "seed": 1,
+    "record": "19-1",
+    "price": 16,
+    "personal_rating": 9.7
+  },
+  {
+    "name": "Luke Mechler",
+    "school": "WIS",
+    "weight": 157,
+    "seed": 17,
+    "record": "18-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Cael Swensen",
+    "school": "SDSU",
+    "weight": 157,
+    "seed": 16,
+    "record": "24-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Daniel Cardenas",
+    "school": "STAN",
+    "weight": 157,
+    "seed": 9,
+    "record": "17-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jaivon Jones",
+    "school": "UALR",
+    "weight": 157,
+    "seed": 24,
+    "record": "19-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Mason Shrader",
+    "school": "CMU",
+    "weight": 157,
+    "seed": 25,
+    "record": "24-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Brandon Cannon",
+    "school": "OHST",
+    "weight": 157,
+    "seed": 8,
+    "record": "18-2",
+    "price": 3,
+    "personal_rating": null
+  },
+  {
+    "name": "Landon Robideau",
+    "school": "OKST",
+    "weight": 157,
+    "seed": 5,
+    "record": "16-2",
+    "price": 7,
+    "personal_rating": 8
+  },
+  {
+    "name": "Gavin Drexler",
+    "school": "NDSU",
+    "weight": 157,
+    "seed": 28,
+    "record": "16-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Charlie Millard",
+    "school": "MINN",
+    "weight": 157,
+    "seed": 21,
+    "record": "18-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Vinny Zerban",
+    "school": "ISU",
+    "weight": 157,
+    "seed": 12,
+    "record": "15-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Derek Raike",
+    "school": "OHIO",
+    "weight": 157,
+    "seed": 13,
+    "record": "21-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jimmy Harrington",
+    "school": "HARV",
+    "weight": 157,
+    "seed": 20,
+    "record": "21-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Bryce Lowery",
+    "school": "IND",
+    "weight": 157,
+    "seed": 29,
+    "record": "12-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Kaleb Larkin",
+    "school": "ASU",
+    "weight": 157,
+    "seed": 4,
+    "record": "24-2",
+    "price": 9,
+    "personal_rating": 7
+  },
+  {
+    "name": "Meyer Shapiro",
+    "school": "COR",
+    "weight": 157,
+    "seed": 3,
+    "record": "15-1",
+    "price": 10,
+    "personal_rating": 8
+  },
+  {
+    "name": "Laird Root",
+    "school": "UNC",
+    "weight": 157,
+    "seed": 30,
+    "record": "16-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Kai Owen",
+    "school": "COL",
+    "weight": 157,
+    "seed": 19,
+    "record": "18-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ethen Miller",
+    "school": "VT",
+    "weight": 157,
+    "seed": 14,
+    "record": "16-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ty Watters",
+    "school": "WVU",
+    "weight": 157,
+    "seed": 11,
+    "record": "22-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Colton Washleski",
+    "school": "UVA",
+    "weight": 157,
+    "seed": 22,
+    "record": "20-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Dylan Evans",
+    "school": "PITT",
+    "weight": 157,
+    "seed": 27,
+    "record": "21-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jude Swisher",
+    "school": "PENN",
+    "weight": 157,
+    "seed": 6,
+    "record": "20-3",
+    "price": 6,
+    "personal_rating": null
+  },
+  {
+    "name": "Kannon Webster",
+    "school": "ILL",
+    "weight": 157,
+    "seed": 7,
+    "record": "20-4",
+    "price": 4,
+    "personal_rating": null
+  },
+  {
+    "name": "Jonathan Ley",
+    "school": "NAVY",
+    "weight": 157,
+    "seed": 26,
+    "record": "26-12",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Kaleb Burgess",
+    "school": "BUFF",
+    "weight": 157,
+    "seed": 23,
+    "record": "18-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Logan Rozynski",
+    "school": "LEH",
+    "weight": 157,
+    "seed": 10,
+    "record": "13-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Cameron Catrabone",
+    "school": "MICH",
+    "weight": 157,
+    "seed": 15,
+    "record": "18-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "DJ McGee",
+    "school": "GMU",
+    "weight": 157,
+    "seed": 18,
+    "record": "24-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Garrett McChesney",
+    "school": "EDIN",
+    "weight": 157,
+    "seed": 31,
+    "record": "12-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Antrell Taylor",
+    "school": "NEB",
+    "weight": 157,
+    "seed": 2,
+    "record": "22-3",
+    "price": 12,
+    "personal_rating": 10
+  },
+  {
+    "name": "Yannis Charles",
+    "school": "MORG",
+    "weight": 157,
+    "seed": 33,
+    "record": "5-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jeb Prechtel",
+    "school": "BELL",
+    "weight": 157,
+    "seed": 32,
+    "record": "18-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Mitchell Mesenbrink",
+    "school": "PSU",
+    "weight": 165,
+    "seed": 1,
+    "record": "22-0",
+    "price": 16,
+    "personal_rating": 10
+  },
+  {
+    "name": "Braeden Scoles",
+    "school": "ILL",
+    "weight": 165,
+    "seed": 17,
+    "record": "16-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Paddy Gallagher",
+    "school": "OHST",
+    "weight": 165,
+    "seed": 16,
+    "record": "15-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Bryce Hepner",
+    "school": "UNC",
+    "weight": 165,
+    "seed": 9,
+    "record": "15-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Sean Seefeldt",
+    "school": "PENN",
+    "weight": 165,
+    "seed": 24,
+    "record": "20-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Mac Church",
+    "school": "VT",
+    "weight": 165,
+    "seed": 25,
+    "record": "24-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Matty Bianchi",
+    "school": "UALR",
+    "weight": 165,
+    "seed": 8,
+    "record": "19-2",
+    "price": 3,
+    "personal_rating": null
+  },
+  {
+    "name": "LaDarion Lockett",
+    "school": "OKST",
+    "weight": 165,
+    "seed": 5,
+    "record": "16-2",
+    "price": 7,
+    "personal_rating": 7.5
+  },
+  {
+    "name": "Cody Goebel",
+    "school": "WIS",
+    "weight": 165,
+    "seed": 28,
+    "record": "12-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Brock Woodcock",
+    "school": "SIUE",
+    "weight": 165,
+    "seed": 21,
+    "record": "28-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Cesar Alvan",
+    "school": "COL",
+    "weight": 165,
+    "seed": 12,
+    "record": "27-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Andrew Sparks",
+    "school": "MINN",
+    "weight": 165,
+    "seed": 13,
+    "record": "19-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ty Whalen",
+    "school": "PRIN",
+    "weight": 165,
+    "seed": 20,
+    "record": "20-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ryan Burgos",
+    "school": "EDIN",
+    "weight": 165,
+    "seed": 29,
+    "record": "20-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Nicco Ruiz",
+    "school": "ASU",
+    "weight": 165,
+    "seed": 4,
+    "record": "23-5",
+    "price": 9,
+    "personal_rating": null
+  },
+  {
+    "name": "Mikey Caliendo",
+    "school": "IOWA",
+    "weight": 165,
+    "seed": 3,
+    "record": "18-4",
+    "price": 10,
+    "personal_rating": 6.7
+  },
+  {
+    "name": "Thomas Snipes",
+    "school": "CIT",
+    "weight": 165,
+    "seed": 30,
+    "record": "22-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Noah Mulvaney",
+    "school": "BUCK",
+    "weight": 165,
+    "seed": 19,
+    "record": "25-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Andrew Barbosa",
+    "school": "RUT",
+    "weight": 165,
+    "seed": 14,
+    "record": "18-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ryder Downey",
+    "school": "UNI",
+    "weight": 165,
+    "seed": 11,
+    "record": "21-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Matthew Olguin",
+    "school": "ORST",
+    "weight": 165,
+    "seed": 22,
+    "record": "17-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "EJ Parco",
+    "school": "STAN",
+    "weight": 165,
+    "seed": 27,
+    "record": "12-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "LJ Araujo",
+    "school": "NEB",
+    "weight": 165,
+    "seed": 6,
+    "record": "18-8",
+    "price": 6,
+    "personal_rating": null
+  },
+  {
+    "name": "Max Brignola",
+    "school": "LEH",
+    "weight": 165,
+    "seed": 7,
+    "record": "17-4",
+    "price": 4,
+    "personal_rating": null
+  },
+  {
+    "name": "Tyler Lillard",
+    "school": "IND",
+    "weight": 165,
+    "seed": 26,
+    "record": "12-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Chris Earnest",
+    "school": "KENT",
+    "weight": 165,
+    "seed": 23,
+    "record": "18-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Will Denny",
+    "school": "NCST",
+    "weight": 165,
+    "seed": 10,
+    "record": "16-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Connor Euton",
+    "school": "ISU",
+    "weight": 165,
+    "seed": 15,
+    "record": "17-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Gunner Filipowicz",
+    "school": "ARMY",
+    "weight": 165,
+    "seed": 18,
+    "record": "19-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jared Keslar",
+    "school": "PITT",
+    "weight": 165,
+    "seed": 31,
+    "record": "15-13",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Joey Blaze",
+    "school": "PUR",
+    "weight": 165,
+    "seed": 2,
+    "record": "22-1",
+    "price": 12,
+    "personal_rating": 8
+  },
+  {
+    "name": "Ryan Vigil",
+    "school": "VMI",
+    "weight": 165,
+    "seed": 33,
+    "record": "14-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Cody Walsh",
+    "school": "DREX",
+    "weight": 165,
+    "seed": 32,
+    "record": "27-13",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Levi Haines",
+    "school": "PSU",
+    "weight": 174,
+    "seed": 1,
+    "record": "21-0",
+    "price": 16,
+    "personal_rating": 10
+  },
+  {
+    "name": "Jared Simma",
+    "school": "UNI",
+    "weight": 174,
+    "seed": 17,
+    "record": "14-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Nick Fine",
+    "school": "COL",
+    "weight": 174,
+    "seed": 16,
+    "record": "24-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Beau Mantanona",
+    "school": "MICH",
+    "weight": 174,
+    "seed": 9,
+    "record": "21-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Garrett Thompson",
+    "school": "OHIO",
+    "weight": 174,
+    "seed": 24,
+    "record": "16-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Sergio Desiante",
+    "school": "VT",
+    "weight": 174,
+    "seed": 25,
+    "record": "20-13",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Alex Facundo",
+    "school": "OKST",
+    "weight": 174,
+    "seed": 8,
+    "record": "16-6",
+    "price": 3,
+    "personal_rating": null
+  },
+  {
+    "name": "Patrick Kennedy",
+    "school": "IOWA",
+    "weight": 174,
+    "seed": 5,
+    "record": "18-4",
+    "price": 7,
+    "personal_rating": null
+  },
+  {
+    "name": "Holden Garcia",
+    "school": "PRIN",
+    "weight": 174,
+    "seed": 28,
+    "record": "21-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Lenny Pinto",
+    "school": "RUT",
+    "weight": 174,
+    "seed": 21,
+    "record": "13-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Carter Schubert",
+    "school": "OKLA",
+    "weight": 174,
+    "seed": 12,
+    "record": "19-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Carter Baer",
+    "school": "BING",
+    "weight": 174,
+    "seed": 13,
+    "record": "18-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Daschle Lamer",
+    "school": "ORST",
+    "weight": 174,
+    "seed": 20,
+    "record": "19-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Avery Bassett",
+    "school": "LH",
+    "weight": 174,
+    "seed": 29,
+    "record": "22-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Carson Kharchla",
+    "school": "OHST",
+    "weight": 174,
+    "seed": 4,
+    "record": "18-4",
+    "price": 9,
+    "personal_rating": null
+  },
+  {
+    "name": "Christopher Minto",
+    "school": "NEB",
+    "weight": 174,
+    "seed": 3,
+    "record": "20-5",
+    "price": 10,
+    "personal_rating": null
+  },
+  {
+    "name": "Riley Davis",
+    "school": "WYO",
+    "weight": 174,
+    "seed": 30,
+    "record": "11-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Logan Messer",
+    "school": "GMU",
+    "weight": 174,
+    "seed": 19,
+    "record": "26-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Moses Espinoza-Owens",
+    "school": "SDSU",
+    "weight": 174,
+    "seed": 14,
+    "record": "27-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "MJ Gaitan",
+    "school": "ISU",
+    "weight": 174,
+    "seed": 11,
+    "record": "16-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Brody Baumann",
+    "school": "PUR",
+    "weight": 174,
+    "seed": 22,
+    "record": "16-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Collin Carrigan",
+    "school": "UNC",
+    "weight": 174,
+    "seed": 27,
+    "record": "13-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Matty Singleton",
+    "school": "NCST",
+    "weight": 174,
+    "seed": 6,
+    "record": "16-3",
+    "price": 6,
+    "personal_rating": null
+  },
+  {
+    "name": "Cam Steed",
+    "school": "MIZZ",
+    "weight": 174,
+    "seed": 7,
+    "record": "15-5",
+    "price": 4,
+    "personal_rating": null
+  },
+  {
+    "name": "Derek Gilcher",
+    "school": "IND",
+    "weight": 174,
+    "seed": 26,
+    "record": "14-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Luca Augustine",
+    "school": "PITT",
+    "weight": 174,
+    "seed": 23,
+    "record": "12-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Myles Takats",
+    "school": "BUCK",
+    "weight": 174,
+    "seed": 10,
+    "record": "22-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Danny Wask",
+    "school": "NAVY",
+    "weight": 174,
+    "seed": 15,
+    "record": "22-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Colin Kelly",
+    "school": "ILL",
+    "weight": 174,
+    "seed": 18,
+    "record": "18-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Cael Valencia",
+    "school": "ASU",
+    "weight": 174,
+    "seed": 31,
+    "record": "16-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Simon Ruiz",
+    "school": "COR",
+    "weight": 174,
+    "seed": 2,
+    "record": "16-0",
+    "price": 12,
+    "personal_rating": null
+  },
+  {
+    "name": "Grant O'Dell",
+    "school": "BELL",
+    "weight": 174,
+    "seed": 33,
+    "record": "24-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Luke Condon",
+    "school": "WIS",
+    "weight": 174,
+    "seed": 32,
+    "record": "13-13",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Rocco Welsh",
+    "school": "PSU",
+    "weight": 184,
+    "seed": 1,
+    "record": "20-0",
+    "price": 16,
+    "personal_rating": 10
+  },
+  {
+    "name": "Ian Bush",
+    "school": "WVU",
+    "weight": 184,
+    "seed": 17,
+    "record": "19-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Rylan Rogers",
+    "school": "LEH",
+    "weight": 184,
+    "seed": 16,
+    "record": "18-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Chris Moore",
+    "school": "ILL",
+    "weight": 184,
+    "seed": 9,
+    "record": "18-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Joe Curtis",
+    "school": "COL",
+    "weight": 184,
+    "seed": 24,
+    "record": "26-2",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Malachi DuVall",
+    "school": "GMU",
+    "weight": 184,
+    "seed": 25,
+    "record": "24-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Silas Allred",
+    "school": "NEB",
+    "weight": 184,
+    "seed": 8,
+    "record": "17-7",
+    "price": 3,
+    "personal_rating": null
+  },
+  {
+    "name": "Brock Mantanona",
+    "school": "MICH",
+    "weight": 184,
+    "seed": 5,
+    "record": "19-6",
+    "price": 7,
+    "personal_rating": null
+  },
+  {
+    "name": "Abraham Wojcikiewicz",
+    "school": "STAN",
+    "weight": 184,
+    "seed": 28,
+    "record": "17-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Tomas Brooker",
+    "school": "APP",
+    "weight": 184,
+    "seed": 21,
+    "record": "26-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Dylan Fishback",
+    "school": "OHST",
+    "weight": 184,
+    "seed": 12,
+    "record": "18-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Isaac Dean",
+    "school": "ISU",
+    "weight": 184,
+    "seed": 13,
+    "record": "17-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Brian Soldano",
+    "school": "OKLA",
+    "weight": 184,
+    "seed": 20,
+    "record": "13-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Nick Fox",
+    "school": "UNI",
+    "weight": 184,
+    "seed": 29,
+    "record": "12-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "James Conway",
+    "school": "F&M",
+    "weight": 184,
+    "seed": 4,
+    "record": "32-2",
+    "price": 9,
+    "personal_rating": null
+  },
+  {
+    "name": "Max McEnelly",
+    "school": "MINN",
+    "weight": 184,
+    "seed": 3,
+    "record": "19-2",
+    "price": 10,
+    "personal_rating": 9
+  },
+  {
+    "name": "Tyler Bienus",
+    "school": "BUCK",
+    "weight": 184,
+    "seed": 30,
+    "record": "19-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jared McGill",
+    "school": "EDIN",
+    "weight": 184,
+    "seed": 19,
+    "record": "17-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jaden Bullock",
+    "school": "VT",
+    "weight": 184,
+    "seed": 14,
+    "record": "20-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Shane Cartagena-Walsh",
+    "school": "RUT",
+    "weight": 184,
+    "seed": 11,
+    "record": "24-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Zack Ryder",
+    "school": "OKST",
+    "weight": 184,
+    "seed": 22,
+    "record": "12-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Aidan Brenot",
+    "school": "NDSU",
+    "weight": 184,
+    "seed": 27,
+    "record": "16-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Eddie Neitenbach",
+    "school": "WYO",
+    "weight": 184,
+    "seed": 6,
+    "record": "20-6",
+    "price": 6,
+    "personal_rating": null
+  },
+  {
+    "name": "Angelo Ferrari",
+    "school": "IOWA",
+    "weight": 184,
+    "seed": 7,
+    "record": "11-3",
+    "price": 4,
+    "personal_rating": 8
+  },
+  {
+    "name": "Chase Kranitz",
+    "school": "PITT",
+    "weight": 184,
+    "seed": 26,
+    "record": "15-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ceasar Garza",
+    "school": "POLY",
+    "weight": 184,
+    "seed": 23,
+    "record": "18-2",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Caleb Campos",
+    "school": "AMER",
+    "weight": 184,
+    "seed": 10,
+    "record": "25-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Sal Perrine",
+    "school": "OHIO",
+    "weight": 184,
+    "seed": 15,
+    "record": "19-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jake Dailey",
+    "school": "UNC",
+    "weight": 184,
+    "seed": 18,
+    "record": "18-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Mahonri Rushton",
+    "school": "UNCO",
+    "weight": 184,
+    "seed": 31,
+    "record": "17-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Aeoden Sinclair",
+    "school": "MIZZ",
+    "weight": 184,
+    "seed": 2,
+    "record": "30-1",
+    "price": 12,
+    "personal_rating": 9.5
+  },
+  {
+    "name": "Sam Goin",
+    "school": "IND",
+    "weight": 184,
+    "seed": 33,
+    "record": "12-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Caleb Uhlenhopp",
+    "school": "UVU",
+    "weight": 184,
+    "seed": 32,
+    "record": "16-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Josh Barr",
+    "school": "PSU",
+    "weight": 197,
+    "seed": 1,
+    "record": "19-0",
+    "price": 16,
+    "personal_rating": 10
+  },
+  {
+    "name": "Dillon Bechtold",
+    "school": "BUCK",
+    "weight": 197,
+    "seed": 17,
+    "record": "15-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Branson John",
+    "school": "MD",
+    "weight": 197,
+    "seed": 16,
+    "record": "25-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Angelo Posada",
+    "school": "STAN",
+    "weight": 197,
+    "seed": 9,
+    "record": "16-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Brock Zurawski",
+    "school": "RID",
+    "weight": 197,
+    "seed": 24,
+    "record": "22-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Evan Bates",
+    "school": "MIZZ",
+    "weight": 197,
+    "seed": 25,
+    "record": "21-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "DJ Parker",
+    "school": "OKLA",
+    "weight": 197,
+    "seed": 8,
+    "record": "19-8",
+    "price": 3,
+    "personal_rating": null
+  },
+  {
+    "name": "Joey Novak",
+    "school": "WYO",
+    "weight": 197,
+    "seed": 5,
+    "record": "17-3",
+    "price": 7,
+    "personal_rating": null
+  },
+  {
+    "name": "Kael Wisler",
+    "school": "MSU",
+    "weight": 197,
+    "seed": 28,
+    "record": "25-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Rune Lawrence",
+    "school": "WVU",
+    "weight": 197,
+    "seed": 21,
+    "record": "17-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Luke Geog",
+    "school": "OHST",
+    "weight": 197,
+    "seed": 12,
+    "record": "16-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Bennett Berge",
+    "school": "SDSU",
+    "weight": 197,
+    "seed": 13,
+    "record": "16-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Wyatt Ingham",
+    "school": "WIS",
+    "weight": 197,
+    "seed": 20,
+    "record": "17-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Colton Hawks",
+    "school": "ASU",
+    "weight": 197,
+    "seed": 29,
+    "record": "7-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Sonny Sasso",
+    "school": "VT",
+    "weight": 197,
+    "seed": 4,
+    "record": "25-5",
+    "price": 9,
+    "personal_rating": null
+  },
+  {
+    "name": "Stephen Little",
+    "school": "UALR",
+    "weight": 197,
+    "seed": 3,
+    "record": "15-2",
+    "price": 10,
+    "personal_rating": null
+  },
+  {
+    "name": "Kade Rule",
+    "school": "CHAT",
+    "weight": 197,
+    "seed": 30,
+    "record": "18-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Zayne Lehman",
+    "school": "OHIO",
+    "weight": 197,
+    "seed": 19,
+    "record": "19-2",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Gabe Sollars",
+    "school": "IND",
+    "weight": 197,
+    "seed": 14,
+    "record": "15-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Camden McDanel",
+    "school": "NEB",
+    "weight": 197,
+    "seed": 11,
+    "record": "20-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Devin Wasley",
+    "school": "NDSU",
+    "weight": 197,
+    "seed": 22,
+    "record": "21-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Gabe Arnold",
+    "school": "IOWA",
+    "weight": 197,
+    "seed": 27,
+    "record": "18-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Justin Rademacher",
+    "school": "ORST",
+    "weight": 197,
+    "seed": 6,
+    "record": "23-3",
+    "price": 6,
+    "personal_rating": null
+  },
+  {
+    "name": "Cody Merrill",
+    "school": "OKST",
+    "weight": 197,
+    "seed": 7,
+    "record": "17-4",
+    "price": 4,
+    "personal_rating": null
+  },
+  {
+    "name": "Ben Vanadia",
+    "school": "PUR",
+    "weight": 197,
+    "seed": 26,
+    "record": "15-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Mikey Squires",
+    "school": "BING",
+    "weight": 197,
+    "seed": 23,
+    "record": "19-3",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Mac Stout",
+    "school": "PITT",
+    "weight": 197,
+    "seed": 10,
+    "record": "19-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Remy Cotton",
+    "school": "RUT",
+    "weight": 197,
+    "seed": 15,
+    "record": "18-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Andrew Reall",
+    "school": "BRWN",
+    "weight": 197,
+    "seed": 18,
+    "record": "34-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Kael Bennie",
+    "school": "UVU",
+    "weight": 197,
+    "seed": 31,
+    "record": "15-16",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Rocky Elam",
+    "school": "ISU",
+    "weight": 197,
+    "seed": 2,
+    "record": "18-0",
+    "price": 12,
+    "personal_rating": 9
+  },
+  {
+    "name": "Karson Tompkins",
+    "school": "AF",
+    "weight": 197,
+    "seed": 33,
+    "record": "21-12",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Blake Schaffer",
+    "school": "KENT",
+    "weight": 197,
+    "seed": 32,
+    "record": "22-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Yonger Bastida",
+    "school": "ISU",
+    "weight": 285,
+    "seed": 1,
+    "record": "25-0",
+    "price": 16,
+    "personal_rating": null
+  },
+  {
+    "name": "Vincent Mueller",
+    "school": "COL",
+    "weight": 285,
+    "seed": 17,
+    "record": "25-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Jimmy Mullen",
+    "school": "VT",
+    "weight": 285,
+    "seed": 16,
+    "record": "22-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Cole Mirasola",
+    "school": "PSU",
+    "weight": 285,
+    "seed": 9,
+    "record": "17-6",
+    "price": 0,
+    "personal_rating": 8
+  },
+  {
+    "name": "Connor Barket",
+    "school": "DUKE",
+    "weight": 285,
+    "seed": 24,
+    "record": "23-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Alex Semenenko",
+    "school": "BRWN",
+    "weight": 285,
+    "seed": 25,
+    "record": "25-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Ben Kueter",
+    "school": "IOWA",
+    "weight": 285,
+    "seed": 8,
+    "record": "9-7",
+    "price": 3,
+    "personal_rating": 8
+  },
+  {
+    "name": "Nick Feldman",
+    "school": "OHST",
+    "weight": 285,
+    "seed": 5,
+    "record": "23-5",
+    "price": 7,
+    "personal_rating": 9.2
+  },
+  {
+    "name": "Jarrett Stoner",
+    "school": "MIZZ",
+    "weight": 285,
+    "seed": 28,
+    "record": "23-14",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Juan Mora",
+    "school": "OKLA",
+    "weight": 285,
+    "seed": 21,
+    "record": "19-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Braxton Amos",
+    "school": "WIS",
+    "weight": 285,
+    "seed": 12,
+    "record": "20-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Spencer Lanosga",
+    "school": "NAVY",
+    "weight": 285,
+    "seed": 13,
+    "record": "20-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Dayton Pitzer",
+    "school": "PITT",
+    "weight": 285,
+    "seed": 20,
+    "record": "16-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Luke Rasmussen",
+    "school": "SDSU",
+    "weight": 285,
+    "seed": 29,
+    "record": "11-11",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "AJ Ferrari",
+    "school": "NEB",
+    "weight": 285,
+    "seed": 4,
+    "record": "15-3",
+    "price": 9,
+    "personal_rating": 9
+  },
+  {
+    "name": "Taye Ghadiali",
+    "school": "MICH",
+    "weight": 285,
+    "seed": 3,
+    "record": "23-2",
+    "price": 10,
+    "personal_rating": 9
+  },
+  {
+    "name": "Jack Forbes",
+    "school": "UVU",
+    "weight": 285,
+    "seed": 30,
+    "record": "19-12",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Nate Schon",
+    "school": "DREX",
+    "weight": 285,
+    "seed": 19,
+    "record": "18-5",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Koy Hopke",
+    "school": "MINN",
+    "weight": 285,
+    "seed": 14,
+    "record": "20-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Devon Dawson",
+    "school": "NIU",
+    "weight": 285,
+    "seed": 11,
+    "record": "31-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Trevor Tinker",
+    "school": "POLY",
+    "weight": 285,
+    "seed": 22,
+    "record": "11-4",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Hunter Catka",
+    "school": "RUT",
+    "weight": 285,
+    "seed": 27,
+    "record": "20-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Nathan Taylor",
+    "school": "LEH",
+    "weight": 285,
+    "seed": 6,
+    "record": "16-3",
+    "price": 6,
+    "personal_rating": null
+  },
+  {
+    "name": "Konner Doucet",
+    "school": "OKST",
+    "weight": 285,
+    "seed": 7,
+    "record": "17-3",
+    "price": 4,
+    "personal_rating": null
+  },
+  {
+    "name": "Luke Luffman",
+    "school": "ILL",
+    "weight": 285,
+    "seed": 26,
+    "record": "14-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Stephan Monchery",
+    "school": "APP",
+    "weight": 285,
+    "seed": 23,
+    "record": "23-7",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "David Szuba",
+    "school": "ASU",
+    "weight": 285,
+    "seed": 10,
+    "record": "22-9",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Brady Colbert",
+    "school": "ARMY",
+    "weight": 285,
+    "seed": 15,
+    "record": "18-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Christian Carroll",
+    "school": "WYO",
+    "weight": 285,
+    "seed": 18,
+    "record": "19-6",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Brenan Morgan",
+    "school": "UVA",
+    "weight": 285,
+    "seed": 31,
+    "record": "13-10",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Isaac Trumble",
+    "school": "NCST",
+    "weight": 285,
+    "seed": 2,
+    "record": "16-0",
+    "price": 12,
+    "personal_rating": null
+  },
+  {
+    "name": "Mason Rebuck",
+    "school": "BLOO",
+    "weight": 285,
+    "seed": 33,
+    "record": "22-8",
+    "price": 0,
+    "personal_rating": null
+  },
+  {
+    "name": "Emmanuel Ulrich",
+    "school": "AMER",
+    "weight": 285,
+    "seed": 32,
+    "record": "21-14",
+    "price": 0,
+    "personal_rating": null
+  }
+]
